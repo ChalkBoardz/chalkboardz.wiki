@@ -45,20 +45,36 @@ Objectives:
 4. Assign next weeks Tasks
 
 > Meeting begins at 3:05
+
 > Discussed what the had done
+
 > Jack illustrated merits of Two Hats brand beer
+
 > Andrew built a new webpage on git repo, current state: Hello World
+
 > Jack reported a sample font he found for display, required commercial license
+
 > Nick related on how the RPi units can pull the desired “chalkboard” font properly
+
 > Discussion: Put together font sampler for client, we need to schedule a meeting with Alibi
+
 > Picks from found sampler: Play Hard; Listen to your Heart; eat Cake; Forgive. ALT: Read Books; AND
+
 >Jack too that insanity and grabbed relevant fonts: Blockography; Grutch Shaded; Candy Inc; Apple Berry; ALT: Sketch Book; Bergamot Ornaments
+
 > Jack will send E-mail to Client for font discussion.
+
 > Discovered #7 Worst way to die: hit by horseradish-covered day-old baguette in Nutella Brawl
+
 > Budget for  ZeroW Rpi units and S-D cards, approx $36 + shipping and handling, possibly requiring power cables.
+
 > Debate over licensing for fonts for protect, decided on application.
+
 > Font Licenses: $190 (ouch)
+
 > Current Holdbacks: Client Needs, Hardware.
+
 > Tasks; All: Continue studying CSS, Jekyll too; 
+
 > Next Week: Meet with clients to find out how many RPis needed, talk about fonts @ Normal time
 
