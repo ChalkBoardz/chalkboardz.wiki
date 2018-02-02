@@ -74,7 +74,7 @@ Objectives:
 
 > Current Holdbacks: Client Needs, Hardware.
 
-> Tasks; All: Continue studying CSS, Jekyll too; 
+> Tasks; All: Continue studying CSS, Jekyll too; Jack, C.J.: contact client, fonthunting Colin: Jekyll documentation, Nick: Fight through RPi Shortage
 
 > Next Week: Meet with clients to find out how many RPis needed, talk about fonts @ Normal time
 
