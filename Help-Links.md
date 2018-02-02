@@ -1,0 +1,17 @@
+GitHub pages basic help - https://help.github.com/categories/github-pages-basics/
+
+GitHub pages advanced help - https://help.github.com/categories/customizing-github-pages/
+
+Configuring Jekyll - https://help.github.com/articles/configuring-jekyll/
+
+Jekyll Data files explanation - https://jekyllrb.com/docs/datafiles/
+
+Jekyll Data structure explanation - https://jekyllrb.com/docs/structure/
+
+Jekyll explanation of github pages - https://jekyllrb.com/docs/github-pages/
+
+Tutorial of Github pages by Barry Clark - https://github.com/barryclark/jekyll-now
+
+Tutorial of Github pages by Barry Clark 2 -https://www.smashingmagazine.com/2014/08/build-blog-jekyll-github-pages/
+
+Customizing CSS and HTML in your Jekyll theme - https://help.github.com/articles/customizing-css-and-html-in-your-jekyll-theme/
