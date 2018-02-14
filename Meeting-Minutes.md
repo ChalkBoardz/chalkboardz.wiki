@@ -127,6 +127,6 @@ Objectives:
 
 >Agreed to send month’s specials for mockups
 
->Discussed desired performance, esp. “Sold out” functionality
+>Discussed desired performance, agreed to make a good faith effort at implementing "sold out" functionality.
 
-> Concluded
+>Concluded
