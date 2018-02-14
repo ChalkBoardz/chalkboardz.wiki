@@ -78,3 +78,55 @@ Objectives:
 
 > Next Week: Meet with clients to find out how many RPis needed, talk about fonts @ Normal time
 
+**Meeting 3a [2/13 @ 2:40]**
+Attending: C.J., Andrew, Colin, Jack, Nick
+
+Objectives:
+1. Determine what we should ask Alibi at meeting 3b
+
+>Two broad categories: what they want the font to be, and what hardware they’re getting.
+
+>If they’re getting smart TVs, we don’t R-Pis
+
+>Does the tv have a USB, does it have a built-n browser… etc.
+
+>Really, all we need is to know the model, and we can get what we need from the specs
+
+> Find number of TVs
+
+>Get a dummy menu, so we can send screen caps to client.
+
+>Nick looked into alts for the R-Pi, concluded that the specific model we were looking at is the only one that will serve our needs. 
+
+> Add to to-do list: Documentation for setting up the new R-Pi,s browsers on new tvs if/when Alibi chooses to install them.
+
+>TODO: get authentic chalkboard background.
+
+> Concluded @ 3:00
+
+
+**Meeting 3b [2/13 @ 3:30]**
+Attending: C.J., Andrew, Colin, Jack, Nick
+
+Objectives:
+1. Ask About what was decided in 3a
+
+>Compared fonts from meeting 2 for Client(Kerri)
+
+>Got TV specs from Client
+
+>Got better menu specs for display
+
+>”What servers are supposed to do, but don’t”
+
+>Specials, what’s on tap, bakery items, advertising.
+
+>”Not full menu, highlight stuff”
+
+>Look into scrolling, other animations via javascript
+
+>Agreed to send month’s specials for mockups
+
+>Discussed desired performance, esp. “Sold out” functionality
+
+> Concluded
