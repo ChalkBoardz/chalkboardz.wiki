@@ -1,3 +1,5 @@
+Jekyll Help - https://www.youtube.com/playlist?list=PLLAZ4kZ9dFpOPV5C5Ay0pHaa0RJFhcmcB
+
 GitHub pages basic help - https://help.github.com/categories/github-pages-basics/
 
 GitHub pages advanced help - https://help.github.com/categories/customizing-github-pages/
