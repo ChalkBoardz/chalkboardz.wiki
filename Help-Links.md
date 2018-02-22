@@ -1,5 +1,11 @@
 Jekyll Help - https://www.youtube.com/playlist?list=PLLAZ4kZ9dFpOPV5C5Ay0pHaa0RJFhcmcB
 
+Better Jekyll help - https://www.youtube.com/watch?v=E_wbXR1O5Jc
+
+Jekyll Local Install Windows - https://learn.cloudcannon.com/jekyll/install-jekyll-on-windows/
+
+Jekyll Local Install Mac - https://learn.cloudcannon.com/jekyll/install-jekyll-on-os-x/
+
 GitHub pages basic help - https://help.github.com/categories/github-pages-basics/
 
 GitHub pages advanced help - https://help.github.com/categories/customizing-github-pages/
