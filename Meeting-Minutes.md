@@ -130,3 +130,23 @@ Objectives:
 >Discussed desired performance, agreed to make a good faith effort at implementing "sold out" functionality.
 
 >Concluded
+
+**Meeting 4  [2/23 @ 3:05] Atending: C.J., Andrew, Colin, Jack, Nick**
+
+Objectives: Report on progress
+
+> Nick got SD card partitioned, OS on root partition, boot loader into boot partition, able to connect to wi-fi with packages and dependencies updates, RPi only needs desktop environment set up before we can start playing with the visuals for slideshow.
+
+>For Colin and C.J., Jekyll is proving difficult to understand and get working. Few resources are available for CSV tables with, Jekyll but keeping the system user-friendly is a priority. Suggestion to use different data structure, but then additional work would be needed to make the interface user-friendly. 
+
+>Daily specials are debated. Scripting different webpages for different days would be difficult. 
+
+>Should the date check be in the demon, or in the browser?
+
+>Misc discussion over these point as we remind ourselves what we needed to say.
+
+>Jack reported progress on getting fonts that match what the client wanted but are still free.
+
+>Tasks: Keep on Keeping’ on.
+
+>Meeting concluded @ 3:30
