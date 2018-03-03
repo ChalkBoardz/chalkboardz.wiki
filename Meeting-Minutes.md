@@ -131,7 +131,8 @@ Objectives:
 
 >Concluded
 
-**Meeting 4  [2/23 @ 3:05] Atending: C.J., Andrew, Colin, Jack, Nick**
+**Meeting 4  [2/23 @ 3:05] 
+Attending: C.J., Andrew, Colin, Jack, Nick**
 
 Objectives: Report on progress
 
@@ -150,3 +151,31 @@ Objectives: Report on progress
 >Tasks: Keep on Keeping’ on.
 
 >Meeting concluded @ 3:30
+
+
+**Meeting 5 [3/2 @ 3:00]** Attending: C.J., Andrew, Colin, Jack, Nick
+
+Objectives: Discuss elevator pitch and abstract
+
+
+>Colin discovered that Jekyll can support date scripting, so daily menus can be built at the start of the week. Test build on the git shows that it does, in fact, work!
+
+>Incidentally, Jekyll is a gremlin-tongue made to punish programmers for their sins
+
+>Nick is struggling with the Rpi thanks to native issues, but is making progress
+
+>We’re a little behind on the funding elevator pitch, but CJ will write a script and insert it into the meeting minutes here 
+
+https://docs.google.com/document/d/14PSp5E3y-k254KSEDmo5rhZOT_5Wyw-3XJSAn2WVcyw/edit?usp=sharing
+
+which Jack will perform and upload following input from other group members
+
+>Jack found some free fonts, still looking for suitable wingding inserts, will also find chalkboard image for background.
+
+>Andrew will look into page cycles for slide length.
+
+>Talked about adding a ‘beacon’ to the deliverable, to expand the impact and reach of our service.
+
+>Meeting concluded @ 3:30
+
+
