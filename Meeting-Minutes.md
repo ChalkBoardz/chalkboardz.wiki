@@ -164,11 +164,9 @@ Objectives: Discuss elevator pitch and abstract
 
 >Nick is struggling with the Rpi thanks to native issues, but is making progress
 
->We’re a little behind on the funding elevator pitch, but CJ will write a script and insert it into the meeting minutes here 
+>We’re a little behind on the funding elevator pitch, but CJ will write a script and insert it into the meeting minutes here, which Jack will perform and upload following input from other group members
 
 https://docs.google.com/document/d/14PSp5E3y-k254KSEDmo5rhZOT_5Wyw-3XJSAn2WVcyw/edit?usp=sharing
-
-which Jack will perform and upload following input from other group members
 
 >Jack found some free fonts, still looking for suitable wingding inserts, will also find chalkboard image for background.
 
