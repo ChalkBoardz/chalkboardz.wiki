@@ -177,3 +177,24 @@ https://docs.google.com/document/d/14PSp5E3y-k254KSEDmo5rhZOT_5Wyw-3XJSAn2WVcyw/
 >Meeting concluded @ 3:30
 
 
+**Meeting 6 [3/9 @ 3:08]** Attending: C.J., Andrew, Colin, Nick
+Objectives: Status reports, abstract and technical hire drafts, budget discussion.
+
+>Nick is experiencing difficulties with the RPi that range from the frustrating to the bizarre and is looking into alternatives. We may have to abandon the concept entirely and use an alternate method of automated webpage access.
+
+> Andrew found javascript for a webpage slideshow, working at understanding the concept, some debate regarding slide timing.
+
+> Colin and Jack are tinkering with the stylesheets to match client aesthetic desires.
+
+>C.J. has completed a draft for the abstract, stuck on technical hire script. Doc Links: 
+
+>Abstract: 
+https://docs.google.com/document/d/1a8DglqmKBCZaIEoSJqSqAJlpms7P9jRBChxvhtJXy3o/edit?usp=sharing
+
+>Technical Hire:https://docs.google.com/document/d/1J3Dem6a1pJFlKd63Xgr2ksUWksqlfDTlLgufenQKb2s/edit?usp=sharing
+
+>Nick estimates that getting a proper RPi setup will cost approximately $50 given his current problems with his current hardware.
+
+>Meeting concluded @ 3:37
+
+
