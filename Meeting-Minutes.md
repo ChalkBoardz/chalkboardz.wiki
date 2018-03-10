@@ -191,7 +191,8 @@ Objectives: Status reports, abstract and technical hire drafts, budget discussio
 >Abstract: 
 https://docs.google.com/document/d/1a8DglqmKBCZaIEoSJqSqAJlpms7P9jRBChxvhtJXy3o/edit?usp=sharing
 
->Technical Hire:https://docs.google.com/document/d/1J3Dem6a1pJFlKd63Xgr2ksUWksqlfDTlLgufenQKb2s/edit?usp=sharing
+>Technical Hire: 
+https://docs.google.com/document/d/1J3Dem6a1pJFlKd63Xgr2ksUWksqlfDTlLgufenQKb2s/edit?usp=sharing
 
 >Nick estimates that getting a proper RPi setup will cost approximately $50 given his current problems with his current hardware.
 
