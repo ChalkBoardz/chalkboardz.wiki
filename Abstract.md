@@ -1,4 +1,5 @@
 I took what CJ wrote and tried to mold it to the format Mike sent out in his email/notification.
+
 CJ's: https://docs.google.com/document/d/1a8DglqmKBCZaIEoSJqSqAJlpms7P9jRBChxvhtJXy3o/edit?usp=sharing
 
 Reaching and informing customers is an important part of business, and signage has always been a critical concern for business owners to do such.  Maintaining signage can be costly if paying for posters or designers to make the signs.  Maintaining this can be time consuming to re-write and design daily if done in-house, taking away from other work.  One way around these downsides is to move to a digital sign, but to employ a digital replacement might require high startup costs or a large knowledge base to get it up and running.
