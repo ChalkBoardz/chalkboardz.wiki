@@ -199,7 +199,7 @@ https://docs.google.com/document/d/1J3Dem6a1pJFlKd63Xgr2ksUWksqlfDTlLgufenQKb2s/
 >Meeting concluded @ 3:37
 
 
-**Meeting 5 [3/2 @ 3:05]** Attending: C.J., Andrew, Colin, Nick
+**Meeting 7 [3/23 @ 3:05]** Attending: C.J., Andrew, Colin, Nick
 Objectives: Progress Reports
 >C.J. got some done on technical hire script, tinkering with poster.
 
