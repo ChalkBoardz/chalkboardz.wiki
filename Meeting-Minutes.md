@@ -212,3 +212,21 @@ Objectives: Progress Reports
 >Continue on current courses, clean up issues
 
 >Meeting concluded @ 3:20
+
+**Meeting 8 [3/30 @ 3:00]** Attending: C.J., Andrew, Colin, Jack, Nick
+
+Objectives: Reports and Decisions
+
+> Nick got the RPi running smoothly, boots to desktop, but now getting a browser to work is the chief obstacle. Though, there are a few candidates that could suffice with more work.
+
+> C.J. will e-mail to Mike about poster template.
+
+> Little progress to report on client-side and slideshow
+
+> Nick found a YAML converter, allowing the client to build slides in Microsoft Excel. 
+
+> Jack has a spare TV for testing purposes.
+
+>We’re waiting on raw data from Client.
+
+> Meeting Concluded @ 3:25
