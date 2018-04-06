@@ -230,3 +230,21 @@ Objectives: Reports and Decisions
 >We’re waiting on raw data from Client.
 
 > Meeting Concluded @ 3:25
+
+**Meeting 9 [4/6 @ 3:00]** Attending: C.J., Andrew, Colin, Jack, Nick
+Objectives: Reports and Decisions, Finish Technical Hire Script
+> Nick had to switch to rasbien because arch cannot work with improperly named or missing webkit gtk 2 package, and he cannot fix what he can get at in the available time
+
+> Nick formatted RPi, (again) installed and updated rasbien and its working, albeit less quickly than we had hoped, but testing all components is not yet compete, we might still need to switch to chromecast.
+
+> Jack and Colin are tinkering with CSVs and refactoring the code to look better, still tinkering with aesthetics as well
+
+> We’re on track to meet all the client’s specifications… but nothing beyond them. 
+
+> CJ still waiting on templates, getting help on technical hire script.
+
+> CJ will hunt down Mike to get templates, Jack and Colin will shuffle colors and separate pages to make data fit, Nick will rebuild RPI, and Andrew make pastries and bread pages to allow Jack and Colin’s work to proceed. 
+
+> Jack will get On-Tap menu and venue picture for background. 
+
+> Meeting called @ 3:20
