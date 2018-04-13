@@ -247,4 +247,23 @@ Objectives: Reports and Decisions, Finish Technical Hire Script
 
 > Jack will get On-Tap menu and venue picture for background. 
 
+
+Meeting 10 [4/13 @ 3:00] Attending: C.J., Andrew, Colin, Jack, 
+
+Objectives: Reports and Decisions,
+
+>Andrew fixed spacing issues on the webpage, menu pop-up, and examined date issues for slideshows
+
+>C.J. Started on poster now that Mike sent out template
+
+>Nick texted report: switched to rasbien to get webpage running, tweaking chromium to work better with our webpage by configuring local cache
+
+>Debate on how to handle cache vis-a-vis live updates
+
+>Jack will record Hire video, upload data. 
+
+>Colin will help Andrew with date issues
+
+>Meeting called at 3:18
+
 > Meeting called @ 3:20
