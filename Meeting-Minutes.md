@@ -248,7 +248,7 @@ Objectives: Reports and Decisions, Finish Technical Hire Script
 > Jack will get On-Tap menu and venue picture for background. 
 
 
-Meeting 10 [4/13 @ 3:00] Attending: C.J., Andrew, Colin, Jack, 
+***Meeting 10 [4/13 @ 3:00]*** Attending: C.J., Andrew, Colin, Jack, 
 
 Objectives: Reports and Decisions,
 
@@ -267,3 +267,17 @@ Objectives: Reports and Decisions,
 >Meeting called at 3:18
 
 > Meeting called @ 3:20
+
+***Meeting 11 [4/20 @ 3:00]*** Attending: C.J., Andrew, Colin, Jack, Nick
+
+Objectives: Bring everything together!
+
+> Nick has the RPi running!
+
+> Andrew and Nick tested the slideshow with the Pi, calibrating settings to optimize performance and appearance
+
+> Many problems presented themselves, browsers were blamed.
+
+> More testing, browser was not at fault, Javascript was to blame.
+
+> Meeting called @3:33 to move to more productive space
