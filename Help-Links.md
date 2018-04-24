@@ -23,3 +23,5 @@ Tutorial of Github pages by Barry Clark - https://github.com/barryclark/jekyll-n
 Tutorial of Github pages by Barry Clark 2 -https://www.smashingmagazine.com/2014/08/build-blog-jekyll-github-pages/
 
 Customizing CSS and HTML in your Jekyll theme - https://help.github.com/articles/customizing-css-and-html-in-your-jekyll-theme/
+
+Last Semester's System Design Document: https://docs.google.com/document/d/1e8zJjpQUOVQ11ja4ppmE6_U4TA23m8B8elcp-wL9KfI/edit
