@@ -281,3 +281,5 @@ Objectives: Bring everything together!
 > More testing, browser was not at fault, Javascript was to blame.
 
 > Meeting called @3:33 to move to more productive space
+
+>Last Semester's system Design Document: https://docs.google.com/document/d/1e8zJjpQUOVQ11ja4ppmE6_U4TA23m8B8elcp-wL9KfI/edit
