@@ -283,3 +283,36 @@ Objectives: Bring everything together!
 > Meeting called @3:33 to move to more productive space
 
 >Last Semester's system Design Document: https://docs.google.com/document/d/1e8zJjpQUOVQ11ja4ppmE6_U4TA23m8B8elcp-wL9KfI/edit
+
+***Meeting 1 [4/27 @ 3:15]*** Attending: C.J., Andrew, Colin, Jack, Nick
+Objectives:
+	1.	Wrap-up project
+	2.	Presentation Prep
+
+> Jack and Colin adjusted Rpi’s resolution, some discussion of vizio’s input specs
+
+> Sketched out presentation responsibilities.
+
+> CJ Intro 1min
+
+> Colin Repo 2min
+
+> Andrew JS iFrame 1-2min
+
+> Jack Fonts/Client Issues 1min
+
+> Nick Raspberry ~~Hell~~Pi 2-3 mins (Fillibuster)
+
+> CJ Closing/Future 2 min
+
+> 540 total commits!
+
+> TODO: Send mike invitation to repos, oops
+
+> TODO: Verify with Mike whether we are allowed to give our project to the clients
+
+> TODO: See about handing repo to Alibi
+
+> TODO: talk with Mike about the maintenance needs Chalkboardz that can’t be handles by the self-maintenance suite.
+
+> Meeting called @4:15
