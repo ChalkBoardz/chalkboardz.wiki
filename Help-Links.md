@@ -27,3 +27,5 @@ Customizing CSS and HTML in your Jekyll theme - https://help.github.com/articles
 Last Semester's System Design Document: https://docs.google.com/document/d/1e8zJjpQUOVQ11ja4ppmE6_U4TA23m8B8elcp-wL9KfI/edit
 
 Delivered Design Document: https://docs.google.com/document/d/11PtE486EhQ295HokbLAY6Lpxf2qSYdaJj4jbciVSlYw/edit?usp=sharing
+
+User Manual: https://docs.google.com/document/d/1pRya6H_Z1UywlFzeQPg3Ywnzs7nZ_HxiVWzxoGkvJhs/edit?usp=sharing
